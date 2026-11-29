@@ -1,0 +1,106 @@
+series: Overlord
+catatan: >-
+  id = terjemahan baku yang selalu disuntikkan ke prompt. aliases = ejaan varian yang
+  mengarah ke terjemahan yang sama. locked=false berarti hanya saran, tidak dipaksa.
+  reveal_chapter = istilah baru boleh dipakai sejak bab itu; sebelum itu QC memblokirnya.
+  Nomor bab di sini memakai urutan global seri (v01 = bab 1-9).
+terms:
+  - en: Momonga
+    id: Momonga
+    kind: character
+    aliases: [Momon]
+    notes: nama pemain; jangan diterjemahkan
+  - en: Ainz Ooal Gown
+    id: Ainz Ooal Gown
+    kind: org
+    notes: nama guild; tetap apa adanya
+  - en: Yggdrasil
+    id: Yggdrasil
+    kind: term
+    aliases: [YGGDRASIL]
+  - en: Great Tomb of Nazarick
+    id: Makam Agung Nazarick
+    kind: place
+    aliases: [Nazarick, "the Great Tomb"]
+    notes: sebutan lengkap diterjemahkan; nama pendek "Nazarick" tetap
+  - en: Slane Theocracy
+    id: Teokrasi Slane
+    kind: org
+    aliases: [Theocracy]
+  - en: Baharuth Empire
+    id: Kekaisaran Baharuth
+    kind: org
+    aliases: [Empire]
+  - en: Carne Village
+    id: Desa Carne
+    kind: place
+  - en: HeroHero
+    id: HeroHero
+    kind: character
+    notes: nama pemain; jangan diterjemahkan
+  - en: Albedo
+    id: Albedo
+    kind: character
+  - en: Shalltear Bloodfallen
+    id: Shalltear
+    kind: character
+    aliases: [Shalltear]
+  - en: Demiurge
+    id: Demiurge
+    kind: character
+  - en: Cocytus
+    id: Cocytus
+    kind: character
+  - en: Aura Bella Fiora
+    id: Aura
+    kind: character
+    aliases: [Aura]
+  - en: Mare Bello Fiore
+    id: Mare
+    kind: character
+    aliases: [Mare]
+  - en: Sebas Tian
+    id: Sebas
+    kind: character
+    aliases: [Sebas]
+  - en: Touch Me
+    id: Touch Me
+    kind: character
+    notes: nama pemain; jangan diterjemahkan
+  - en: Peroroncino
+    id: Peroroncino
+    kind: character
+  - en: Ulbert Alain Odle
+    id: Ulbert
+    kind: character
+    aliases: [Ulbert]
+  - en: Gazef Stronoff
+    id: Gazef Stronoff
+    kind: character
+    aliases: [Gazef]
+  - en: Nigun Grid Luin
+    id: Nigun
+    kind: character
+    aliases: [Nigun]
+  - en: Enri Emmot
+    id: Enri
+    kind: character
+    aliases: [Enri]
+  - en: elder lich
+    id: lich kuno
+    kind: term
+  - en: elder black ooze
+    id: ooze hitam kuno
+    kind: term
+  - en: overlord
+    id: overlord
+    kind: term
+    notes: nama ras; huruf kecil, jangan jadi "tuan kegelapan"
+  - en: DMMO-RPG
+    id: DMMO-RPG
+    kind: term
+    notes: akronim; pertahankan
+  - en: NPC
+    id: NPC
+    kind: term
+    notes: akronim; pertahankan

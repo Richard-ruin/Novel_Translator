@@ -1,0 +1,58 @@
+series: Overlord
+catatan: >-
+  Profil gaya bicara per tokoh. first_person: aku|gue|saya. second_person: kamu|lu|Anda.
+  politeness: kasar|santai|netral|sopan|formal. Tidak perlu mengisi semua tokoh.
+characters:
+  Momonga:
+    aliases: [Momon, Ainz, "Ainz Ooal Gown", "Guild Master"]
+    first_person: aku
+    second_person: kamu
+    politeness: netral
+    voice: >-
+      tenang dan datar, kalimat pendek; sering menahan diri dan menyembunyikan panik;
+      saat tampil sebagai penguasa Nazarick nada bicaranya lebih formal dan berwibawa
+    notes: Pemain yang terjebak sebagai overlord; guild master Ainz Ooal Gown.
+  HeroHero:
+    first_person: gue
+    second_person: lu
+    politeness: santai
+    voice: >-
+      lesu dan banyak mengeluh, gaya bicara jalanan, sering memakai "sih", "deh", "nih";
+      kalimat pendek karena kelelahan
+    notes: Rekan guild yang bekerja lembur di dunia nyata.
+  Albedo:
+    first_person: aku
+    second_person: Anda
+    politeness: sopan
+    voice: >-
+      sangat formal saat resmi, tetapi meledak-ledak dan obsesif bila menyangkut Momonga
+  Shalltear:
+    first_person: aku
+    second_person: kamu
+    politeness: santai
+    voice: manja, flamboyan, suka menggoda; kalimat berlebihan dan teatrikal
+  Demiurge:
+    first_person: saya
+    second_person: Anda
+    politeness: formal
+    voice: tenang, sopan, berbelit; selalu menyusun kalimat seperti laporan resmi
+  Cocytus:
+    first_person: aku
+    second_person: kamu
+    politeness: netral
+    voice: kalimat pendek dan kaku, seperti prajurit yang berbicara seperlunya
+  Sebas:
+    first_person: saya
+    second_person: Anda
+    politeness: formal
+    voice: bahasa pelayan tua yang santun, rapi, dan tidak berlebihan
+  Nigun:
+    first_person: aku
+    second_person: kamu
+    politeness: netral
+    voice: angkuh dan percaya diri, meremehkan lawan
+  Gazef:
+    first_person: saya
+    second_person: Anda
+    politeness: sopan
+    voice: tegas dan jujur, bahasa seorang ksatria berbakti

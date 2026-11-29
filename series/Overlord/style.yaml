@@ -1,0 +1,34 @@
+series: Overlord
+target_language: id
+register:
+  narration: bahasa tulis yang luwes dan mengalir; kalimat bervariasi panjangnya; hindari struktur kaku
+    terjemahan harfiah
+  dialogue: bahasa lisan natural sesuai tokoh dan situasi; boleh memakai partikel (sih, kok, deh, nih)
+    bila cocok dengan profil tokoh
+  inner_thought: monolog batin; kalimat lebih pendek, lebih pribadi daripada narasi
+  action: tempo cepat, kalimat pendek, kata kerja konkret
+honorifics:
+  policy: keep
+  map:
+    san: Kak
+    kun: ''
+    chan: Kak
+    sama: ''
+    dono: Tuan
+    sensei: Sensei
+  address_notes: Sapaan menyesuaikan hubungan dan tingkat kesopanan di profil tokoh.
+rules:
+  sfx: Efek suara dan onomatope diterjemahkan menurut maknanya (mis. “Ba-ding!” → “Ting!”); jangan dibiarkan
+    dalam bahasa Inggris.
+  idioms: Idiom dan kiasan diterjemahkan maknanya, bukan kata per katanya.
+  numbers: Angka, satuan, dan istilah game/statistik dipertahankan apa adanya.
+  punctuation: Pertahankan tanda kutip dialog dan tanda pisah; jangan menambah penjelasan di dalam teks.
+  names: Nama diri memakai glosarium; jangan mengubah ejaan nama.
+extra_instructions: []
+tokens:
+  chunk_chars: 3500
+  prev_paragraphs: 2
+  max_glossary_lines: 40
+  max_fact_lines: 60
+  summary_words: 120
+  digest_words: 300

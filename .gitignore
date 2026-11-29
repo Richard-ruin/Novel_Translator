@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+novel_translator.sqlite3*
+output/*
+!output/.gitkeep
+input/Overlord/OEBPS/
+*.log
+usage_log.jsonl
+usage_test_result.json
