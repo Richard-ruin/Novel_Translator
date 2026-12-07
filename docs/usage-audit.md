@@ -1,7 +1,7 @@
 # Audit pemakaian kredit vs token tercatat
 
 Tanggal audit: 2026-11-20 · repo `Novel_Translator` · router `http://localhost:20128/v1`
-(griphub, model `griphub/deepseek-v4.1-flash`)
+(MODEL, model `MODEL/deepseek-v4.1-flash`)
 
 ## Ringkasan
 
@@ -191,7 +191,7 @@ dengan `call_id`, `attempt`, `request_id` bila ada, token, dan status) + `usage_
 ## Cara pakai
 
 ```bash
-# 1. Jalankan tiga tes tagihan (butuh GRIPHUB_API_KEY di .env)
+# 1. Jalankan tiga tes tagihan (butuh MODEL_API_KEY di .env)
 python test_usage.py                 # interaktif, isi angka dashboard
 python test_usage.py --no-input      # tanpa tanya-jawab
 

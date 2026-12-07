@@ -8,7 +8,7 @@ Tiga tes dengan prompt sederhana:
 Untuk tiap tes skrip mencetak: usage dari respons, total dari log lokal, perkiraan biaya,
 lalu meminta pengurangan kredit dari dashboard router untuk dibandingkan.
 
-Jalankan:  python test_usage.py            (butuh GRIPHUB_API_KEY di .env)
+Jalankan:  python test_usage.py            (butuh MODEL_API_KEY di .env)
            python test_usage.py --no-input (tanpa tanya-jawab, untuk otomasi)
 """
 

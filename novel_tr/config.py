@@ -94,10 +94,10 @@ class Settings:
     @classmethod
     def load(cls, env: dict | None = None) -> "Settings":
         env = load_env() if env is None else env
-        model = env.get("GRIPHUB_MODEL", "deepseek-v4.1-flash")
+        model = env.get("MODEL_MODEL", "deepseek-v4.1-flash")
         return cls(
-            api_key=env.get("GRIPHUB_API_KEY", ""),
-            base_url=env.get("GRIPHUB_BASE_URL", "https://griphubrouter.web.id/v1"),
+            api_key=env.get("MODEL_API_KEY", ""),
+            base_url=env.get("MODEL_BASE_URL", "https://MODELrouter.web.id/v1"),
             model_translate=env.get("MODEL_TRANSLATE", model),
             model_knowledge=env.get("MODEL_KNOWLEDGE", model),
             model_summary=env.get("MODEL_SUMMARY", model),
@@ -138,7 +138,7 @@ class Settings:
     def require_key(self) -> None:
         if not self.api_key or self.api_key.startswith("***"):
             raise SystemExit(
-                "GRIPHUB_API_KEY kosong atau masih placeholder di .env — isi dulu."
+                "MODEL_API_KEY kosong atau masih placeholder di .env — isi dulu."
             )
 
 

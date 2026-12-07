@@ -118,7 +118,7 @@ series/Overlord/style.yaml       register, honorifik, aturan, anggaran token
 .env                             API key, model, ukuran potongan, tarif
 ```
 
-Variabel `.env` yang dikenal: `GRIPHUB_API_KEY`, `GRIPHUB_BASE_URL`, `GRIPHUB_MODEL`
+Variabel `.env` yang dikenal: `MODEL_API_KEY`, `MODEL_BASE_URL`, `MODEL_MODEL`
 (default semua peran), `MODEL_TRANSLATE`, `MODEL_KNOWLEDGE`, `MODEL_SUMMARY`,
 `CHUNK_CHARS`, `QC_RETRIES`, `TRANSLATE_TEMPERATURE`, `REQUEST_TIMEOUT`,
 `PRICE_INPUT_PER_MTOK`, `PRICE_OUTPUT_PER_MTOK`, `USD_TO_IDR`.
